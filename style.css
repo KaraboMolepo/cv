@@ -1,0 +1,40 @@
+body {
+    border: solid;
+    border-width: 2rem;
+    border-color: #f73294fd;
+}
+
+header {
+    padding-top: 1rem;
+    padding-left: 3rem;
+}
+
+main {
+    padding-bottom: 1rem;
+    padding-left: 3rem;
+}
+
+h2 {
+    text-decoration: underline;
+    text-decoration-color: #f397c5fd;
+}
+
+p {
+    max-width: 80%;
+}
+
+#video-contact {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer {
+    height: 2rem;
+    background-color: #f397c5fd;
+    padding: 0.2rem;
+
+    p {
+        margin-bottom: 0;
+    }
+}
